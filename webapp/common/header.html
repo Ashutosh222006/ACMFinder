@@ -1,0 +1,167 @@
+<style>
+.navbar {
+	background: #FFFFFF !important;
+	padding: 14px 0;
+	border-bottom: 1px solid #ECECEC;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, .06);
+	font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+	font-size: 30px;
+	font-weight: 700;
+	color: #0A0F18 !important;
+	letter-spacing: .5px;
+}
+
+.navbar-brand span {
+	color: #D4AF37;
+}
+
+.navbar-brand i {
+	color: #D4AF37;
+	margin-right: 10px;
+}
+
+.navbar-nav .nav-link {
+	color: #1A202C !important;
+	font-size: 15px;
+	font-weight: 600;
+	padding: 10px 18px !important;
+	margin: 0 2px;
+	position: relative;
+	transition: .3s;
+}
+
+.navbar-nav .nav-link::after {
+	content: "";
+	position: absolute;
+	left: 18px;
+	right: 18px;
+	bottom: 3px;
+	height: 2px;
+	background: #D4AF37;
+	transform: scaleX(0);
+	transform-origin: left;
+	transition: .3s;
+}
+
+.navbar-nav .nav-link:hover::after, .navbar-nav .nav-link.active::after
+	{
+	transform: scaleX(1);
+}
+
+.navbar-nav .nav-link:hover {
+	color: #D4AF37 !important;
+}
+
+.dropdown-menu {
+	border: none;
+	border-radius: 12px;
+	box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+	padding: 10px 0;
+	margin-top: 12px;
+}
+
+.dropdown-item {
+	font-size: 14px;
+	font-weight: 500;
+	padding: 10px 22px;
+	transition: .3s;
+}
+
+.dropdown-item:hover {
+	background: #FDF8F0;
+	color: #D4AF37;
+	padding-left: 28px;
+}
+
+.navbar-toggler {
+	border: none;
+}
+
+.navbar-toggler:focus {
+	box-shadow: none;
+}
+
+@media ( max-width :991px) {
+	.navbar-nav {
+		margin-top: 15px;
+	}
+}
+</style>
+
+<nav class="navbar navbar-expand-lg">
+
+	<div class="container">
+
+		<a class="navbar-brand" href="/ACMFinder/jsp/home.jsp"> <i
+			class="fa-solid fa-building"></i> ACM <span>Finder</span>
+
+		</a>
+
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+			data-bs-target="#navbarSupportedContent">
+
+			<span class="navbar-toggler-icon"></span>
+
+		</button>
+
+		<div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+			<ul class="navbar-nav ms-auto">
+
+				<li class="nav-item"><a class="nav-link active"
+					href="/ACMFinder/jsp/home.jsp"> Home </a></li>
+
+				<li class="nav-item"><a class="nav-link"
+					href="/ACMFinder/about_section/about.jsp"> About </a></li>
+
+				<li class="nav-item"><a class="nav-link"
+					href="/ACMFinder/user/search.jsp"> Search Hostel </a></li>
+
+				<li class="nav-item"><a class="nav-link"
+					href="/ACMFinder/jsp/contact_us.jsp"> Contact </a></li>
+
+				<li class="nav-item dropdown"><a
+					class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+
+						Registration </a>
+
+					<ul class="dropdown-menu">
+
+						<li><a class="dropdown-item"
+							href="/ACMFinder/owner/owner_registration.jsp"> Owner
+								Registration </a></li>
+
+						<li><a class="dropdown-item"
+							href="/ACMFinder/user/user_registration.jsp"> User
+								Registration </a></li>
+
+					</ul></li>
+
+				<li class="nav-item dropdown"><a
+					class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+
+						Login </a>
+
+					<ul class="dropdown-menu">
+
+						<li><a class="dropdown-item"
+							href="/ACMFinder/admin/admin_login.jsp"> Admin Login </a></li>
+
+						<li><a class="dropdown-item"
+							href="/ACMFinder/owner/owner_login.jsp"> Owner Login </a></li>
+
+						<li><a class="dropdown-item"
+							href="/ACMFinder/user/user_login.jsp"> User Login </a></li>
+
+					</ul></li>
+
+			</ul>
+
+		</div>
+
+	</div>
+
+</nav>
